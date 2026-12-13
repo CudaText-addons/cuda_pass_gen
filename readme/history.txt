@@ -1,2 +1,10 @@
+2026.11.27
++ cmd "Generate 10 passwords in new tab" - so that you can choose a more preferred password
+
+2025.05.24
++ option: pass_unique - generating password without repeating characters (by default: 1)
++ special characters: @#$%
++ auto-selecting the generated password
+
 2019.01.29
 initial
